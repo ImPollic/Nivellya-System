@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Combate Nivellya Revamp</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="main">
+        <div class="left-section">
+            <div class="header">
+                <h1 class="meuheader">Sistema de Combate Nivellya Revamp</h1>
+            </div>
+            
+            <div class="users">
+                <div class="character-card attacker">
+                    <h2>Atacante</h2>
+                    
+                    <div class="input-group">
+                        <label for="hp-attacker">Pontos de Vida</label>
+                        <input type="number" id="hp-attacker" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="atk-attacker">Pontos de Ataque</label>
+                        <input type="number" id="atk-attacker" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="def-attacker">Pontos de Defesa</label>
+                        <input type="number" id="def-attacker" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="wis-attacker">Pontos de Sabedoria</label>
+                        <input type="number" id="wis-attacker" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="agi-attacker">Pontos de Agilidade</label>
+                        <input type="number" id="agi-attacker" min="0" value="0">
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="input-group">
+                        <label for="reflex-attacker">D20 >= para Desvio (Reflexo)</label>
+                        <input type="number" id="reflex-attacker" min="0" value="20">
+                    </div>
+                    <div class="input-group">
+                        <label for="dex-attacker">D20 >= para Crítico (Destreza)</label>
+                        <input type="number" id="dex-attacker" min="0" value="20">
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="input-group">
+                        <label for="type-attacker">Tipo</label>
+                        <select id="type-attacker">
+                            <option value="angelical">Angelical</option>
+                            <option value="fantasmagorico">Fantasmagórico</option>
+                            <option value="abissal">Abissal</option>
+                            <option value="bestial">Bestial</option>
+                            <option value="vital">Vital</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="attack-type-attacker">Forma de Ataque</label>
+                        <select id="attack-type-attacker">
+                            <option value="fisico">Físico</option>
+                            <option value="especial">Especial</option>
+                           
+                        </select>
+                    </div>
+                </div>
+
+                <div class="character-card defender">
+                    <h2>Defensor</h2>
+                    
+                    <div class="input-group">
+                        <label for="hp-defender">Pontos de Vida</label>
+                        <input type="number" id="hp-defender" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="atk-defender">Pontos de Ataque</label>
+                        <input type="number" id="atk-defender" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="def-defender">Pontos de Defesa</label>
+                        <input type="number" id="def-defender" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="wis-defender">Pontos de Sabedoria</label>
+                        <input type="number" id="wis-defender" min="0" value="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="agi-defender">Pontos de Agilidade</label>
+                        <input type="number" id="agi-defender" min="0" value="0">
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="input-group">
+                        <label for="reflex-defender">D20 >= para Desvio (Reflexo)</label>
+                        <input type="number" id="reflex-defender" min="0" value="20">
+                    </div>
+                    <div class="input-group">
+                        <label for="dex-defender">D20 >= para Crítico (Destreza)</label>
+                        <input type="number" id="dex-defender" min="0" value="20">
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="input-group">
+                        <label for="type-defender">Tipo</label>
+                        <select id="type-defender">
+                            <option value="angelical">Angelical</option>
+                            <option value="fantasmagorico">Fantasmagórico</option>
+                            <option value="abissal">Abissal</option>
+                            <option value="bestial">Bestial</option>
+                            <option value="vital">Vital</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="down-section">
+                <h2>Já possui um personagem em mente?</h2>
+                <div class="down-section-main">
+                    <div class="down-section-main-chac">
+                        <img src="./assets/Lyra.png" alt="" width="190px" height="190px">
+                        <p class="down-sec-type">Angelical</p>
+                        <div>
+                            <p class="down-sec-p">HP ⭐⭐⭐</p>
+                            <p class="down-sec-p">ATK ⭐⭐⭐⭐</p>
+                            <p class="down-sec-p">DEF ⭐⭐</p>
+                            <p class="down-sec-p">SAB ⭐⭐⭐⭐</p>
+                            <p class="down-sec-p">AGI ⭐⭐⭐</p>
+                            <p class="down-sec-p">REF ⭐⭐</p>
+                            <p class="down-sec-p">DES ⭐⭐⭐</p>
+                        </div>
+                        
+                    </div>
+                    <div class="down-section-main-chac">
+                        <img src="./assets/Rogerio.png" alt="" width="190px" height="190px">
+                        <p class="down-sec-type">Bestial</p>
+                        <div>
+                            <p class="down-sec-p">HP ⭐⭐⭐⭐</p>
+                            <p class="down-sec-p">ATK ⭐⭐⭐</p>
+                            <p class="down-sec-p">DEF ⭐⭐⭐⭐</p>
+                            <p class="down-sec-p">SAB ⭐⭐</p>
+                            <p class="down-sec-p">AGI ⭐⭐⭐</p>
+                            <p class="down-sec-p">REF ⭐⭐</p>
+                            <p class="down-sec-p">DES ⭐⭐⭐</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: center; align-items: center; gap: 10px; padding: 5px;">
+                    <button class="btn-attack2" id="tobecomeattack">Tornar Atacante</button>
+                    <button class="btn-invert2" id="tobecomedefense">Tornar Defensor</button>
+                    <input type="number" placeholder="Digite o nível dos personagens" value="1" id="levelpersonagens">
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="right-section">
+            <div class="button-container">
+                <button class="btn-attack">Calcular</button>
+                <button class="btn-invert">Inverter</button>
+                <button class="btn-reset">Resetar</button>
+            </div>
+
+            <div class="battle-section">
+                <h3>📜 Log da Batalha</h3>
+                <div class="battle-log" id="battle-log"></div>
+            </div>
+
+            <div class="converter-section">
+                <h2 class="converter-title">Conversor Level e Pontos para Estatísticas</h2>
+                <p class="converter-description">
+                    Caso você esteja lidando com um sistema de level e traduzindo para estatísticas, insira o nível do seu usuário: (Obs: em até 21 pontos)
+                </p>
+                
+                <div class="converter-input-group">
+                    <label for="lvl-attacker">Level do Usuário</label>
+                    <input type="number" id="lvl-attacker" min="1" value="1">
+                </div>
+
+                <div class="converter-distribution">
+                    <h3 class="distribution-title">Pontos de Distribuição</h3>
+                    
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Ataque</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-ataque" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-ataque" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-ataque" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-ataque" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-ataque" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Sabedoria</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-sabedoria" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-sabedoria" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-sabedoria" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-sabedoria" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-sabedoria" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Defesa</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-defesa" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-defesa" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-defesa" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-defesa" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-defesa" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Vida</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-vida" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-vida" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-vida" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-vida" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-vida" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Reflexo</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-reflexo" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-reflexo" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-reflexo" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-reflexo" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-reflexo" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Destreza </label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-destreza" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-destreza" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-destreza" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-destreza" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-destreza" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="stat-distribution">
+                        <label class="stat-label">Base de Agilidade</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="base-agi" value="1">
+                                <span>1</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-agi" value="2">
+                                <span>2</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-agi" value="3" checked>
+                                <span>3</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-agi" value="4">
+                                <span>4</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="base-agi" value="5">
+                                <span>5</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-buttons">
+                    <button class="btn-attack">Virar Atacante</button>
+                    <button class="btn-invert">Virar Defensor</button>
+                    <button class="btn-reset" id="resetar-conversor">Resetar </button>
+                </div>
+            </div>
+        </div>
+        <div id="pollic"></div>
+        <p style="position: fixed; top: 5px; right: 5px; color: black; font-size: 1.5rem;">por @ImPollic_</p>
+    </main>
+
+    <script src="./index.js"></script>
+    <script src="./distribute.js"></script>
+    <script src="./tobattle.js"></script>
+</body>
+</html>
